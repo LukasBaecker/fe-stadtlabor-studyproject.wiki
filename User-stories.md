@@ -1,1 +1,2 @@
-These are the user storeis
+These are the user stories:
+* 
