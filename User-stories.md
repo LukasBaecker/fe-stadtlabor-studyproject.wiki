@@ -25,6 +25,6 @@ These are the user stories:
     * so that others can see what I'm actually offering
   * want to be contacted by gardeners if they want to join?
     * so that they are able to borrow my community's tools
-  * Inform about our garden’s activities and locations
+  * Inform about our garden’s activities/events and locations
     * so that others can find our garden
 
