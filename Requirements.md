@@ -1,4 +1,4 @@
-- - - PRIVATE GARDENER REQUIREMENTS - - -
+--- PRIVATE GARDENER REQUIREMENTS ---
 
 * Get informed about page, benefits, etc
   * Build info / landing page explaining everything (FE)
@@ -24,7 +24,7 @@
   * Page with form to enter sharables (FE)
   * POST info to REST API for tools -> store in DB (BE)
 
-- - - GROUP ADMIN REQUIREMENTS - - -
+--- GROUP ADMIN REQUIREMENTS ---
 
 * Create garden group
   * Rest-API to create garden group
