@@ -9,7 +9,7 @@
   * implement REST-api for crop variety (BE)
   * add page that displays crop variety (FE)
 
-*  Connect with other gardeners
+* Connect with other gardeners
   * Log-in / Log-out procedure (BE)
   * Log-in / Log-out screen (FE)
   * User database (BE)
