@@ -47,5 +47,5 @@
   * Display them in frontend on the garden events page(FE)
 
 #### Team Composition
-Backend(BE): Brian, Nivedita, Javier
-Frontend(FE): Jonas, Lukas
+- Backend(BE): Brian, Nivedita, Javier
+- Frontend(FE): Jonas, Lukas
