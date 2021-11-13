@@ -31,7 +31,7 @@
 ### GROUP ADMIN REQUIREMENTS
 
 * Create garden group
-  * Rest-API to create garden group
+  * Rest-API to create garden group(BE)
   * Page to create a garden group yourself
    -> you are admin of your own group
    -> Group has name, location, description, contact (e.g. phone and/or email), and tools that the group offers
@@ -43,5 +43,5 @@
 
 * Garden info page
   * Form to add events/activities in garden (FE)
-  * API to POST / GET garden events
-  * Display them in frontend on garden events page
+  * API to POST / GET garden events  (BE)
+  * Display them in frontend on garden events page(FE)
