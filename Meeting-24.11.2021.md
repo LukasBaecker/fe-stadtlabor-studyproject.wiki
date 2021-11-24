@@ -18,7 +18,7 @@
 
   * yes
 
-### 4. language
+### 4. multiple language
 
   * yes
 
